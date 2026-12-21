@@ -59,6 +59,7 @@ relink ~/.claude/hooks/japanese-guard.py $DIR/claude/hooks/japanese-guard.py # �
 relink ~/.claude/hooks/git-guard.py $DIR/claude/hooks/git-guard.py # ユーザーがやると決めた git / gh の操作を止める（settings.json の hooks.PreToolUse の Bash）
 mkdir -p ~/.claude/mods
 relink ~/.claude/mods/agent-row-metrics $DIR/claude/mods/agent-row-metrics # サブエージェントの行の表示（settings.json の CLAUDE_CODE_PLUGIN_DIRS で読み込む）
+relink ~/.claude/mods/chat-bubbles $DIR/claude/mods/chat-bubbles # 会話の吹き出し表示（settings.json の CLAUDE_CODE_PLUGIN_DIRS で読み込む）
 mkdir -p ~/.claude/skills
 relink ~/.claude/skills/crlf-to-lf-converter $DIR/claude/skills/crlf-to-lf-converter
 relink ~/.claude/skills/dependabot-pr-reviewer $DIR/claude/skills/dependabot-pr-reviewer
