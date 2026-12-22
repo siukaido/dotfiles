@@ -23,6 +23,7 @@ alias rmds='find ~ -name ".DS_Store" -type f -delete'
 alias be="bundle exec"
 
 # git系
+alias git='LANGUAGE=en git'
 alias gitst="git st"
 alias gci="git ci"
 alias myfork="git branch -a | grep myfork"
