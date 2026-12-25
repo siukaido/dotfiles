@@ -4,6 +4,38 @@
     "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1",
     "CLAUDE_CODE_PLUGIN_DIRS": "~/.claude/mods/agent-row-metrics:~/.claude/mods/chat-bubbles"
   },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/japanese-guard.py"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*__wrap_up",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/japanese-guard.py"
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/git-guard.py"
+          }
+        ]
+      }
+    ]
+  },
   "statusLine": {
     "type": "command",
     "command": "sh ~/.claude/statusline-command.sh"
@@ -13,6 +45,7 @@
     "gopls-lsp@claude-plugins-official": true
   },
   "language": "Japanese",
+  "feedbackDrafts": "off",
   "alwaysThinkingEnabled": true,
   "effortLevel": "xhigh",
   "skipDangerousModePermissionPrompt": true,
@@ -20,15 +53,5 @@
   "switchModelsOnFlag": false,
   "feedbackSurveyState": {
     "lastShownTime": 1754037866333
-  },
-  "feedbackDrafts": "off",
-  "hooks": {
-    "Stop": [
-      { "hooks": [ { "type": "command", "command": "~/.claude/hooks/japanese-guard.py" } ] }
-    ],
-    "PreToolUse": [
-      { "matcher": "mcp__.*__wrap_up", "hooks": [ { "type": "command", "command": "~/.claude/hooks/japanese-guard.py" } ] },
-      { "matcher": "Bash", "hooks": [ { "type": "command", "command": "~/.claude/hooks/git-guard.py" } ] }
-    ]
   }
 }
