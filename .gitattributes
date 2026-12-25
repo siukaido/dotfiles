@@ -1,0 +1,2 @@
+# 会社固有の autoMode をコミットに含めない(要 git config filter.strip-automode.clean)
+claude/settings.json filter=strip-automode

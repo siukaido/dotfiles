@@ -29,3 +29,6 @@
     prune = true
 [grep]
     lineNumber = true
+[filter "strip-automode"]
+    clean = "jq --indent 2 'del(.autoMode)'"
+    required = true
